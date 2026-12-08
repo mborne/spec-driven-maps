@@ -31,5 +31,6 @@ Toutes les cartes respectent les règles suivantes :
 | [montmorillon-tourisme](montmorillon-tourisme/) | Carte touristique de Montmorillon ([#15](https://github.com/mborne/spec-driven-maps/issues/15)) | réalisée |
 | [montmorillon-bdtopo-3d](montmorillon-bdtopo-3d/) | Carte des bâtiments de Montmorillon en 3D ([#14](https://github.com/mborne/spec-driven-maps/issues/14)) | réalisée |
 | [vignobles](vignobles/) | Où sont les vignobles ? Densité de vignoble par commune et vignes de la BD TOPO | en construction |
+| [communes-population](communes-population/) | Densité de population des communes de France métropolitaine, géométrie simplifiée (GeoJSON ~2 Mo en gzip) | en construction |
 
 Référence : <https://mborne.github.io/montmorillon/>
