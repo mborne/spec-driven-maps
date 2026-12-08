@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "geopf-wfs-download": {
+      "commit": "41d38fd39225de444bffb27c4089e0c359302acf",
+      "computedHash": "fefc624ff42888ad210ad1238c68dd84e3dedb093a36a6ebcec325d3b61bd48e",
+      "skillPath": "skills/2-access/geopf-wfs-download/SKILL.md",
+      "source": "ignfab/geoskills",
+      "sourceType": "github"
+    },
+    "mapshaper-simplify": {
+      "commit": "41d38fd39225de444bffb27c4089e0c359302acf",
+      "computedHash": "66c766119ec506db76265c369473887911024c6ab92c918bb62a46b1c906f116",
+      "skillPath": "skills/3-prepare/mapshaper-simplify/SKILL.md",
+      "source": "ignfab/geoskills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
